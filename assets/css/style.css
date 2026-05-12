@@ -1,0 +1,131 @@
+*{
+  box-sizing: border-box;
+  
+}
+body{
+  font-family: Arial;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+#titulo{
+  display: flex;
+  width: 100%;
+  height: auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f5deb3, #7c5d3a);
+}
+#title{
+  font-size: 55px;
+  
+  font-weight: 900;
+  margin-bottom: 30px;
+}
+.container{
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+  
+}
+.imagem_container{
+  display: flex;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  align-items: center;
+  justify-content: center;
+
+}
+#imagem{
+  width:100%;
+  max-width:400px;
+  height: auto;
+  padding: 10px;
+  border-radius:10px;
+}
+#title_img{
+  display: flex;
+  padding: 10px;
+  font-size: 30px;
+  color: #000;
+  border-radius: 10px;
+  font-weight: 900;
+  justify-content: center;
+  background-color: #e8dcc7; 
+}
+.sobre h3,
+.descricao h3,
+.curiosidade h3{
+  font-size: 30px;
+  text-align: center;
+  margin: 10px;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #e8dcc7;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.texto{
+  font-size: 20px;
+  line-height: 1.6;
+  margin: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  max-width: 900px;
+  text-align: justify;
+  padding: 20px;
+  border-radius: 4px;
+}
+section #saiba_mais{
+  display: flex;
+  flex-direction: row;
+}
+.saiba_mais{
+  display: flex;
+  width: 100%;
+  height: 100px;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+a{
+  text-decoration: none;
+  color: #000;
+}
+a:hover{
+  color:#f00;
+}
+footer{
+  display: flex;
+  width: 100%;
+  height: 80px;
+  color: #fff;
+  align-items: center;
+  justify-content: center;
+  background-color: #000;
+}
+@media (max-width:600px){
+  #title{
+    font-size: 30px;
+  }
+  .sub_title{
+    font-size: 20px;
+  }
+  .sobre h3,
+  .descricao h3,
+  .curiosidade h3{
+    font-size: 20px;
+  }
+  .texto{
+    font-size: 14px;
+  }
+  #title_img{
+    font-size: 20px;
+  }
+
+
+}
+
